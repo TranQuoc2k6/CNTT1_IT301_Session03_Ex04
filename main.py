@@ -116,7 +116,7 @@ def main():
             case "3":
                 best_worst_menu(staff)
             case "4":
-                stats_menu()
+                stats_menu(staff)
             case "5":
                 print("Đã chốt bảng doanh số. Tạm biệt!")
                 return
